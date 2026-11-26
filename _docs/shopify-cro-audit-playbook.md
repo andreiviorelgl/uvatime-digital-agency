@@ -245,4 +245,4 @@ Use the audit as a **door opener** into implementation and larger retainers.
 
 ---
 
-*UVATIME internal — keep this file out of the public site nav.*
+*UVATIME internal — lives in `_docs/` so GitHub Pages (Jekyll) does not publish it.*

@@ -26,20 +26,19 @@ Shopify brands often pay for traffic but lose sales on four pages: homepage, col
 ### Deliverables
 1. Annotated before/after layouts in Figma (changes marked on the design)
 2. Expected effect note per change (conversion rate vs average order value)
-3. Priority list: ship before Black Friday vs plan after
+3. Priority list: quick wins to ship before the next sale vs plan later
 4. Walkthrough call with marketers/developers
 
-### Pricing (2026 Black Friday window)
-- 199 EUR if booked by 9 November 2026
-- 350 EUR after that date
+### Pricing
+- 350 EUR fixed price
 - Delivery: within 3 business days after booking
 - Implementation of fixes is not included; UVATIME can quote theme work separately and schedule before a pre-sale code freeze
 
 ### Access needed
-Live store URL only. Shopify admin not required. Analytics from a previous Black Friday are optional but helpful.
+Live store URL only. Shopify admin not required. Analytics from a previous sale are optional but helpful.
 
 ### Best fit
-- Brands preparing for Black Friday / peak season
+- Brands preparing for a sale peak (Black Friday, holidays, seasonal campaigns)
 - Stores with traffic but low conversion
 - Fashion, apparel, beauty, and cosmetics Shopify brands
 - Shopify Plus stores (same review; checkout changes may be part of a later implementation quote)
