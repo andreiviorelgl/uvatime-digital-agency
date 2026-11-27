@@ -1,4 +1,13 @@
 (function () {
+    if (document.querySelector('script[data-domain="uvatime.com"]')) return;
+    var s = document.createElement("script");
+    s.defer = true;
+    s.dataset.domain = "uvatime.com";
+    s.src = "https://plausible.io/js/script.outbound-links.js";
+    document.head.appendChild(s);
+})();
+
+(function () {
     "use strict";
 
     var STORAGE_KEY = "uvatime_lang_pref";
